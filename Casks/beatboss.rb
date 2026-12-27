@@ -1,6 +1,6 @@
 cask "beatboss" do
   version "2.1.0"
-  sha256 "150673fc1ee966d394e2915ea2d4e280e7d648c50caed63014ce33f89904b0c0"
+  sha256 "f8532f18e550a13acb8721e2a9bcafec902a594e0f38308c578974564a71d7f7"
 
   url "https://github.com/TheVolecitor/BeatBoss/releases/download/#{version}/BeatBoss-macOS-#{version}.zip"
   name "BeatBoss"
@@ -14,4 +14,3 @@ cask "beatboss" do
     "~/Library/Preferences/com.thevolecitor.beatboss.plist",
   ]
 end
-
